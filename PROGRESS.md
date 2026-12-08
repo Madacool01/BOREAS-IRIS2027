@@ -6,22 +6,33 @@ delete or rewrite an entry.
 
 ## Current state
 
-December 2026. No code yet. The IRIS Umweltpreis 2027 brief is captured in
-`PLAN.md`: deadline 2027-04-05, ceremony 2027-06-15, youth prizes of €800, and a
-requirement for an implemented project with measured real-world results. The
-project concept itself is still undecided.
+December 2026, no code. The window-ventilation concept is dropped and the
+project restarts at Phase 0: 2–3 weeks of discovering real problems at the
+school, then adapting a proven solution instead of inventing physics. Planned as
+a two-person team. Nothing is built yet.
 
 ## Suggested next step
 
-- Choose the concept — one sentence covering what it does, for whom, and which
-  number it improves.
-- Ask the teacher sponsor about classroom/window camera approval and privacy.
-- Find out which data is actually measurable at school (temperature, CO2, power)
-  and whether readings are accessible.
+- Book the first interviews: caretaker/Schulwart, cleaning staff, cafeteria,
+  sports teacher. Fill the discovery log in `PLAN.md` from the first answer.
+- Ask the city whether two-person youth entries are accepted.
+- For any measurable problem found, start the baseline reading that same week.
 
 ## Log
 
-<!-- Newest entry first. -->
+### 2026-12-08 — Dropped the window coach, switched to problem discovery
+
+- **Changed:** rewrote `PLAN.md` around a Phase 0 discovery phase; kept a
+  one-line tombstone for the dropped concept; rewrote the snapshot here
+- **Why:** a long conversation with a parent produced three objections — the
+  ventilation formulas need genuine HVAC expertise to be trustworthy, existing
+  apps already do the maths, and the problem was assumed rather than researched.
+  New approach: find a real local problem, then adapt a solution whose impact is
+  already proven
+- **Verified:** files rewritten and re-read; no code exists, so nothing else
+  could break
+- **Possible next steps:** 15–20 interviews starting with operational staff;
+  confirm two-person team rules with `iris@mag.linz.at`; start baselines early
 
 ### 2026-12-08 — Set up agent workflow
 
