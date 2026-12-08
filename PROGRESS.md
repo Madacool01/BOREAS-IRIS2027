@@ -6,15 +6,18 @@ delete or rewrite an entry.
 
 ## Current state
 
-The project has no code yet — only its workflow files. `AGENTS.md` tells every
-session to read `PLAN.md` and this file before acting, and to keep both up to
-date.
+December 2026. No code yet. The IRIS Umweltpreis 2027 brief is captured in
+`PLAN.md`: deadline 2027-04-05, ceremony 2027-06-15, youth prizes of €800, and a
+requirement for an implemented project with measured real-world results. The
+project concept itself is still undecided.
 
 ## Suggested next step
 
-- Add the first real idea or requirement to `PLAN.md`.
-- Once code exists, add build/run/test commands to a `## Project conventions`
-  section in `AGENTS.md`.
+- Choose the concept — one sentence covering what it does, for whom, and which
+  number it improves.
+- Ask the teacher sponsor about classroom/window camera approval and privacy.
+- Find out which data is actually measurable at school (temperature, CO2, power)
+  and whether readings are accessible.
 
 ## Log
 
